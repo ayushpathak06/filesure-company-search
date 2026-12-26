@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FileSure — Company Search</title>
+<meta name="description" content="Search Indian companies by name, old name or CIN. Spelling mistakes are okay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav>
+<div class="logo"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="10" height="10" rx="2" fill="#A65DB4"/><rect x="14" y="2" width="10" height="6" rx="2" fill="#C48BD1"/><rect x="2" y="14" width="6" height="10" rx="2" fill="#C48BD1"/><rect x="10" y="14" width="14" height="10" rx="2" fill="#A65DB4" opacity=".55"/></svg>FILESURE</div>
+<div class="navlinks"><a href="#">Developers</a><a href="#">Free Tools</a><a href="#">Pricing</a></div>
+<div style="display:flex;gap:10px"><button class="btn ghost">Book a demo</button><button class="btn">Get Started</button></div>
+</nav>
+<div class="center">
+<h1>India's company filings, <em>analysed.</em></h1>
+<p class="sub">Know any company before you deal with it. Search by name, old name or CIN — even a wrong spelling will find the right company.</p>
+<div class="searchcard">
+<div class="searchtop"><span>Search for:</span><b>● Companies</b><span>○ Directors</span></div>
+<div class="search"><input id="q" type="search" placeholder="Company name, old name, CIN…" autocomplete="off" autofocus><button class="btn" id="go">Search</button></div>
+</div>
+<div class="tries"><span>Try:</span>
+<button data-t="Vasundhra">Vasundhra</button>
+<button data-t="Bluepek">Bluepek (wrong spelling)</button>
+<button data-t="Everline Foods">Everline Foods (old name)</button>
+<button data-t="U63241UP2023PTC100000">a CIN</button>
+</div>
+</div>
+</div></header>
+<main><div class="wrap">
+<div class="filters">
+<select id="state" aria-label="Filter by state"><option value="">All states</option></select>
+<select id="status" aria-label="Filter by status"><option value="">All statuses</option></select>
+<span class="count" id="count"></span>
+</div>
+<div id="results"></div>
+<details id="listSection" open style="margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 21px">
+<summary style="font-weight:700;cursor:pointer;font-size:16px">All 600 companies in this list</summary>
+<p style="color:var(--slate);font-size:14px;line-height:1.6">Every company from the CSV, A to Z. Click any name to search for it.</p>
+<div id="allnames" style="columns:2;column-gap:34px;font-size:14px;line-height:2"></div>
+</details>
+
+</div></main>
+<footer><div class="wrap"><b style="color:var(--purple)">FILESURE</b> · Instant access to business intelligence · Demo list of 600 companies</div></footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

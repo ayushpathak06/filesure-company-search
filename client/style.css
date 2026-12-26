@@ -1,0 +1,49 @@
+:root{--purple:#A65DB4;--purple-d:#8E4A9C;--ink:#12232F;--body:#4B4B4B;--slate:#5B6B7A;--line:#E3E6E8;--green:#2E9E5B}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+.hero{background:linear-gradient(180deg,#fff 0%,#FBF6FC 55%,#FDF3EC 100%);padding:0 20px 56px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#E4D6EF 1.4px,transparent 1.4px);background-size:26px 26px;opacity:.5;mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.wrap{max-width:920px;margin:0 auto;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:.06em;color:var(--purple);font-size:19px}
+.logo svg{display:block}
+.navlinks{display:flex;gap:22px;font-size:14.5px;color:var(--slate);font-weight:500}
+.navlinks a{color:inherit;text-decoration:none}
+.btn{background:var(--purple);color:#fff;border:0;border-radius:8px;padding:11px 20px;font-weight:600;font-size:14.5px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--purple-d)}
+.btn.ghost{background:#fff;color:var(--purple);border:1.5px solid var(--purple)}
+.center{text-align:center;padding-top:44px}
+h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.03em;line-height:1.1;margin:0 0 16px;font-weight:800}
+h1 em{color:var(--purple);font-style:normal}
+.sub{color:var(--body);font-size:17.5px;line-height:1.65;max-width:600px;margin:0 auto 34px}
+.searchcard{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 44px rgba(18,35,47,.10);text-align:left;overflow:hidden}
+.searchtop{background:#F7F8F7;padding:13px 20px;font-size:13.5px;color:var(--slate);display:flex;gap:20px;border-bottom:1px solid var(--line)}
+.searchtop b{color:var(--purple)}
+.search{display:flex;padding:10px;gap:10px}
+.search input{flex:1;border:0;outline:0;padding:12px 14px;font-size:16.5px;min-width:0;font-family:inherit;color:var(--ink)}
+.search .btn{padding:0 30px;border-radius:10px;font-size:15.5px}
+.tries{margin-top:20px;display:flex;gap:9px;flex-wrap:wrap;justify-content:center;align-items:center;font-size:14px;color:var(--slate)}
+.tries button{background:#fff;border:1px solid var(--line);border-radius:20px;padding:8px 16px;cursor:pointer;font-size:13.5px;font-family:inherit;color:var(--ink)}
+.tries button:hover{border-color:var(--purple);color:var(--purple)}
+main{padding:30px 20px 70px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+select{padding:11px 14px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:14.5px;font-family:inherit;color:var(--ink)}
+.count{margin-left:auto;font-size:14px;color:var(--slate)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px 21px;margin-bottom:11px;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:#D9BEE3;box-shadow:0 8px 26px rgba(166,93,180,.10)}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.name{font-size:17.5px;font-weight:700;letter-spacing:-.01em}
+.old{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:600;color:var(--purple-d);background:#F6ECF9;padding:3px 11px;border-radius:20px}
+.badge{flex:none;font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px}
+.Active{background:#E5F4EB;color:#1E7A45}.StrikeOff{background:#FBE7E4;color:#A33B2E}
+.Amalgamated{background:#E7ECF7;color:#2B4C8C}.UnderLiquidation{background:#FBF0D8;color:#8A5A00}
+.meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;padding-top:13px;border-top:1px solid #F0F2F3;font-size:13.5px;color:var(--slate)}
+.meta b{color:var(--ink);font-weight:600}
+.empty{border:1.5px dashed #D9BEE3;border-radius:16px;padding:50px 26px;text-align:center;background:#FDFBFE}
+.empty h2{font-size:25px;letter-spacing:-.02em;margin:0 0 10px}
+.empty p{color:var(--body);line-height:1.65;margin:0 auto 20px;max-width:470px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:20px;padding:9px 18px;cursor:pointer;font-size:14px;margin:3px;font-family:inherit}
+.chip:hover{border-color:var(--purple);color:var(--purple)}
+.more{text-align:center;color:var(--slate);font-size:14px;padding:14px}
+footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--slate);font-size:13.5px}
+@media(max-width:640px){.navlinks{display:none}.search .btn{padding:0 18px}.count{margin-left:0;width:100%}}
